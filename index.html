@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: "DFKai-SB", "BiauKai", serif; display: flex; justify-content: center; background: #f0f0f0; margin: 0; padding: 10px; }
+        .page { width: 210mm; height: 290mm; padding: 15mm; background: white; box-shadow: 0 0 10px rgba(0,0,0,0.1); box-sizing: border-box; display: flex; flex-direction: column; }
+        header { text-align: center; border-bottom: 3px solid #ff9f43; margin-bottom: 20px; padding-bottom: 5px; }
+        h1 { margin: 0; color: #ff9f43; font-size: 32px; }
+        .info { display: flex; justify-content: space-between; font-size: 18px; margin-bottom: 10px; }
+        
+        .section { margin-bottom: 25px; }
+        .title { font-size: 20px; font-weight: bold; margin-bottom: 10px; color: #576574; background: #f1f2f6; padding: 5px 10px; border-left: 5px solid #ff9f43; }
+        
+        /* 練習區 */
+        .grid-practice { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: center; }
+        .char-box { border: 2px solid #c8d6e5; border-radius: 15px; padding: 10px; }
+        .char-big { font-size: 60px; color: #ee5253; font-weight: bold; }
+        .trace-line { border-bottom: 2px dashed #a4b0be; height: 35px; margin-top: 5px; color: #747d8c; }
+
+        /* 連連看區 */
+        .matching { display: flex; justify-content: space-around; align-items: center; margin-top: 15px; }
+        .item { text-align: center; }
+        .img-box { width: 90px; height: 90px; background: #dfe4ea; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 5px; font-size: 12px; color: #747d8c; border: 2px solid #ced6e0; }
+        
+        footer { margin-top: auto; text-align: center; font-size: 16px; color: #747d8c; border-top: 1px solid #eee; padding-top: 10px; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>快樂學注音：ㄅ、ㄆ、ㄇ</h1>
+        </header>
+        <div class="info">
+            <span>姓名：____________</span>
+            <span>日期：____________</span>
+        </div>
+
+        <div class="section">
+            <div class="title">1. 跟我一起唸與寫</div>
+            <div class="grid-practice">
+                <div class="char-box"><div class="char-big">ㄅ</div><div class="trace-line">ㄅ ㄅ ㄅ ㄅ</div></div>
+                <div class="char-box"><div class="char-big">ㄆ</div><div class="trace-line">ㄆ ㄆ ㄆ ㄆ</div></div>
+                <div class="char-box"><div class="char-big">ㄇ</div><div class="trace-line">ㄇ ㄇ ㄇ ㄇ</div></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="title">2. 生活連連看</div>
+            <div class="matching">
+                <div class="item"><div class="img-box">【彩色布丁圖】</div><div>布丁</div></div>
+                <div class="item" style="font-size: 30px;">➡️</div>
+                <div class="item"><div class="img-box" style="font-size: 40px; color: #ee5253;">ㄅ</div><div>請連線</div></div>
+            </div>
+            <div class="matching">
+                <div class="item"><div class="img-box">【彩色噴水/瀑布圖】</div><div>瀑布</div></div>
+                <div class="item" style="font-size: 30px;">➡️</div>
+                <div class="item"><div class="img-box" style="font-size: 40px; color: #ee5253;">ㄆ</div><div>請連線</div></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="title">3. 圈圈看：請把「ㄅ」圈起來</div>
+            <div style="font-size: 45px; text-align: center; letter-spacing: 25px; padding: 20px;">
+                ㄆ ㄅ ㄇ ㄅ ㄆ ㄅ ㄇ
+            </div>
+        </div>
+
+        <footer>
+            「每個人都有無限的可能，相信自己，勇敢前行！」
+        </footer>
+    </div>
+</body>
+</html>
